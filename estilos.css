@@ -59,7 +59,7 @@ a{
     text-decoration: none;
 }
 footer{
-    background-color:#8cc2ff ;
+    background-color:#252525 ;
     padding: 20px;
     border-radius: 20px;
     margin-top: 40px;
@@ -67,6 +67,7 @@ footer{
 footer p, footer a{
     font-weight: 500;
     margin: 0;
+    color: #ffffff;
 }
 
 
