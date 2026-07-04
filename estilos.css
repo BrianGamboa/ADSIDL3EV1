@@ -1,0 +1,106 @@
+html {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(135deg, #dae3f5, #f0f3ff) ;
+}
+body{
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1200px;
+    width: 90%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #7a7a7a;
+    animation: 1s aparecer ease-in-out;
+}
+
+h1 {
+    color: #0a4c98;
+    font-size: 40px;
+    text-align: center;
+    margin: 0 auto 10px auto;
+    /* text-shadow: 0 5px 10px #4d4d4d98; */
+    transition: 0.5 ease-in-out;
+  
+}
+h2{
+    color: #0a4c98;
+    border-left: 8px solid #0a4c98 ;
+    padding-left: 5px;
+    font-size: 25px;
+
+}
+li,p{
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    color: #464646;
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+    object-fit: contain;
+    transition: 0.5 ease-in-out;
+    animation: 1s imagen ease-in-out;
+}
+iframe{
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 600px;
+    object-fit: fill;
+
+}
+a{
+    color: #0a4c98;
+    font-weight: bold;
+    text-decoration: none;
+}
+footer{
+    background-color:#8cc2ff ;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+footer p, footer a{
+    font-weight: 500;
+    margin: 0;
+}
+
+
+
+h1:hover{
+transform: scale(1.05);
+}
+h2:hover{
+    border-left: 8px solid #ce1ce6 ;
+}
+img:hover{
+    transform: scale(1.03) rotate(10deg);
+}
+a:hover{
+    color: #1c61af;
+text-decoration: underline;
+}
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes imagen {
+    from{
+        opacity: 0;
+        transform: translateX(500px) ;
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0) ; 
+    }
+}
